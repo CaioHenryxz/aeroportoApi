@@ -4,10 +4,10 @@ API Spring Boot para consultar aeroportos por cidade, país e código IATA. O pr
 
 ## Recursos da API
 
-- `GET /airport`
-- `GET /city/{cityName}`
-- `GET /country/{countryName}`
-- `GET /iatacode/{iataCode}`
+- `GET /airports/airport`
+- `GET /airports/city/{cityName}`
+- `GET /airports/country/{countryName}`
+- `GET /airports/iatacode/{iataCode}`
 
 ## Executar localmente
 
